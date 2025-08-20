@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">여행샵</string>
+    <string name="default_notification_channel_id">1901234</string>
+
+</resources>
